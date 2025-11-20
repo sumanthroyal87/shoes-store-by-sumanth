@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Products - StrideX</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <div class="logo">StrideX Admin</div>
+        <ul class="nav-links">
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+            <li><a href="admin-products.html">Products</a></li>
+            <li><a href="home.html">Customer Home</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="section">
+    <div class="container">
+        <h2>Manage Products (Admin)</h2>
+        <p>Click the button to change product availability between Available and Out of Stock.</p>
+
+        <div class="table-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Shoe Name</th>
+                        <th>Category</th>
+                        <th>Price (₹)</th>
+                        <th>Availability</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Speed Runner</td>
+                        <td>Running</td>
+                        <td>2499</td>
+                        <td><span id="status-1" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-1" class="btn btn-secondary" onclick="toggleAvailability(1)">Mark Out of Stock</button></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Comfort Walk</td>
+                        <td>Casual</td>
+                        <td>1899</td>
+                        <td><span id="status-2" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-2" class="btn btn-secondary" onclick="toggleAvailability(2)">Mark Out of Stock</button></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Street Sneaker</td>
+                        <td>Sneaker</td>
+                        <td>2199</td>
+                        <td><span id="status-3" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-3" class="btn btn-secondary" onclick="toggleAvailability(3)">Mark Out of Stock</button></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Runner Pro</td>
+                        <td>Running</td>
+                        <td>2999</td>
+                        <td><span id="status-4" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-4" class="btn btn-secondary" onclick="toggleAvailability(4)">Mark Out of Stock</button></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Flex Sport</td>
+                        <td>Sports</td>
+                        <td>2499</td>
+                        <td><span id="status-5" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-5" class="btn btn-secondary" onclick="toggleAvailability(5)">Mark Out of Stock</button></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Street X</td>
+                        <td>Street</td>
+                        <td>2199</td>
+                        <td><span id="status-6" style="color:#0ff;">Available</span></td>
+                        <td><button id="btn-6" class="btn btn-secondary" onclick="toggleAvailability(6)">Mark Out of Stock</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        © 2025 StrideX Admin – WT Project.
+    </div>
+</footer>
+
+</body>
+</html>

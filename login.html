@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - StrideX WT Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="login-wrapper">
+    <div class="login-box">
+        <h1>StrideX Login</h1>
+        <p>WT Project - Simple Login Page</p>
+
+        <form onsubmit="validateLogin(event)">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="text" id="loginEmail" placeholder="Enter your email">
+                <div id="loginEmailError" class="error-message"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password">
+                <div id="loginPasswordError" class="error-message"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">
+                Login
+            </button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
